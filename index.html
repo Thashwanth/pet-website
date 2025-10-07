@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Pets Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            width: 97%;
+            display: flex;
+            background-color: lightblue;
+            justify-content: space-between;
+            padding: 20px;
+            align-items: center;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: space-around;
+            width: 50%;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-size: larger;
+
+        }
+
+        nav a:hover {
+
+            color: gray;
+        }
+
+        body {
+            background-color: #61b9db;
+
+            color: white;
+        }
+
+        .about {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+
+        }
+
+        .about-text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 20px;
+            font-size: 1.2rem;
+            color: white;
+        }
+
+        .about-text button {
+            width: 200px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: rgb(221, 54, 54);
+            color: white;
+            border: none;
+        }
+
+        .about-text b {
+            color: rgb(255, 136, 0);
+        }
+
+        .about-text button:hover {
+            cursor: pointer;
+            background-color: red;
+        }
+
+        .services {
+            width: 100%;
+
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .services-container {
+            width: 80%;
+            padding: 20px;
+
+            border: 1px solid black;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .services-container div {
+            width: 15%;
+            padding: 10px;
+            border: 1px solid black;
+
+        }
+
+        .services-container div:hover {
+            cursor: pointer;
+            transform: translate(0, 3px);
+            border-color: rgb(4, 92, 255);
+            color: gray;
+        }
+
+        .services-inputs {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .services-inputs input {
+            width: 60%;
+            padding: 10px;
+        }
+
+        .services-inputs select {
+            width: 20%;
+            padding: 10px;
+        }
+
+        .heading {
+            font-size: 3em;
+            margin-left: 100px;
+            margin-bottom: 50px;
+
+        }
+
+        .products-items {
+            width: 25%;
+            border: 1px solid rgba(43, 40, 40, 0.363);
+            padding: 10px;
+            border-radius: 20px;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-basis: 30%;
+
+        }
+
+        .products-items:hover {
+            cursor: pointer;
+            transform: scale(1.01);
+            transition: .5s;
+            color: rgb(255, 136, 0);
+
+        }
+
+        .fa-star {
+            font-size: x-small;
+        }
+
+        .products-items div i {
+            background-color: rgb(65, 223, 16);
+            color: white;
+
+            padding: 5px;
+            margin-left: 10px;
+
+        }
+
+        .products-items div i:hover {
+            cursor: pointer;
+
+        }
+
+        .product-section {
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <img src="logo.svg" alt="" width="158px" height="44px">
+        <ul>
+            <li><a href="">Services near me</a> </li>
+            <li><a href="">Produts here</a></li>
+            <li><a href="">help center</a></li>
+            <li><a href="">Login/signup</a></li>
+        </ul>
+    </nav>
+
+    <section class="about">
+        <div class="about-text">
+            <h1>Compare <b>Pet Sitters</b> services <br>near you fo the best Pet sitters prices</h1>
+            <br>
+            <h2>Get the 5 best nearby pet sitters with just one request.</h2>
+            <br>
+            <button>Get 5 best Quotes</button>
+        </div>
+        <img src="istockphoto-1417882544-612x612.jpg" alt="" style="border-radius: 20px;">
+    </section>
+    <h1 class="heading">Services:</h1>
+    <section class="services">
+        <h3 style="color: black;">I am looking for </h3><br>
+        <div class="services-container">
+
+            <div><i class="fa-solid fa-house"></i>house sitting</div>
+            <div><i class="fa-solid fa-dog"></i>Dog Walking</div>
+            <div><i class="fa-solid fa-face-smile"></i>Pet Daycare</div>
+            <div><i class="fa-solid fa-thumbs-up"></i>Pet Grooming</div>
+            <div><i class="fa-solid fa-car"></i>Pet Taxi</div>
+
+        </div><br>
+        <h3 style="color: black;">Near me in </h3>
+        <br>
+        <div class="services-inputs">
+            <input type="text" placeholder="Enter city or postcode">
+
+            <select name="pets">
+                <option value="dog">Dog</option>
+                <option value="cat">Cat</option>
+                <option value="rabbit">Rabbit</option>
+                <option value="hamster">Hamster</option>
+            </select>
+
+        </div>
+    </section><br><br>
+
+    <h1 class="heading">Pet Products:</h1>
+
+    <section class="product-section">
+        <div class="products-items">
+            <img src="p1.jpg" alt="">
+            <h3>Pet care worm trap deworming 10 tablets </h3>
+            <div> <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <h2>RS: 441</h2>
+
+            <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-right-left"></i>
+            </div>
+        </div>
+        <div class="products-items">
+            <img src="p2.jpg" alt="">
+            <h3>Pet care worm trasdfp deworming 10 tablets </h3>
+            <div> <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <h2>RS: 441</h2>
+
+            <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-right-left"></i>
+            </div>
+        </div>
+        <div class="products-items">
+            <img src="p3.jpg" alt="">
+            <h3>Pet care worm trap desdfsadworming 10 tablets </h3>
+            <div> <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <h2>RS: 441</h2>
+
+            <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-right-left"></i>
+            </div>
+        </div>
+        <div class="products-items">
+            <img src="p4.jpg" alt="">
+            <h3>Pet care worm trasdfsadp deworming 10 tablets </h3>
+            <div> <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <h2>RS: 441</h2>
+
+            <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-right-left"></i>
+            </div>
+        </div>
+        <div class="products-items">
+            <img src="p5.jpg" alt="">
+            <h3>Pet care worm dsfsdfstrap deworming 10 tablets </h3>
+            <div> <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <h2>RS: 441</h2>
+
+            <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-right-left"></i>
+            </div>
+        </div>
+        <div class="products-items">
+            <img src="p6.jpg" alt="">
+            <h3>Pet care wosdfsdfsdfdeworming 10 tablets </h3>
+            <div> <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <h2>RS: 441</h2>
+
+            <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-right-left"></i>
+            </div>
+        </div>
+
+    </section>
+
+
+
+</body>
+
+</html>
